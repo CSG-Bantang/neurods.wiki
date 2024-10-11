@@ -1,1 +1,1 @@
-Welcome to the neurods wiki!
+Welcome to the Neuronal Dynamic Systems wiki!
